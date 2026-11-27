@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Krađa Identiteta</title>
+
+    <meta
+        name="description"
+        content="Krađa identiteta preko računala - zlouporaba osobnih podataka, posljedice i zaštita."
+    >
+
+    <!-- GLAVNI CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CSS SAMO ZA ident.html -->
+    <link rel="stylesheet" href="ident.css">
+</head>
+
+<body id="top">
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <div class="institution">
+
+                <div class="shield">
+                    <div class="shield-rs">RS</div>
+                </div>
+
+                <div class="institution-name">
+                    <span>Powered by</span>
+                    <strong>Radni Stol Operations - Franjo</strong>
+                </div>
+
+            </div>
+
+
+            <!-- DESKTOP IZBORNIK -->
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="prijetnje.html">
+                    Računalne Prijetnje
+                </a>
+
+                <a href="phish.html">
+                    Phishing
+                </a>
+
+                <a href="ident.html" class="active">
+                    Krađa Identiteta
+                </a>
+
+                <a href="dark.html">
+                    Dark Web
+                </a>
+
+                <a href="byme.html">
+                    Pomoć i Autor
+                </a>
+
+            </nav>
+
+
+            <!-- MOBILNI GUMB -->
+
+            <button
+                id="menuButton"
+                class="menu-button"
+                type="button"
+                aria-label="Otvori izbornik"
+                aria-expanded="false"
+            >
+                RS
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MOBILNI IZBORNIK
+    ====================================================== -->
+
+    <nav
+        id="mobileMenu"
+        class="mobile-menu"
+        aria-hidden="true"
+    >
+
+        <div class="mobile-menu-title">
+            IZBORNIK
+        </div>
+
+
+        <a href="index.html">
+            <span class="menu-icon">⌂</span>
+            Home
+        </a>
+
+
+        <a href="prijetnje.html">
+            <span class="menu-icon">⇩</span>
+            Računalne Prijetnje
+        </a>
+
+
+        <a href="phish.html">
+            <span class="menu-icon">⚠</span>
+            Phishing
+        </a>
+
+
+        <a href="ident.html">
+            <span class="menu-icon">●</span>
+            Krađa Identiteta
+        </a>
+
+
+        <a href="dark.html">
+            <span class="menu-icon">◈</span>
+            Dark Web
+        </a>
+
+
+        <a href="byme.html">
+            <span class="menu-icon">!</span>
+            Pomoć i Autor
+        </a>
+
+
+        <div class="mobile-menu-line"></div>
+
+
+        <div class="mobile-menu-title">
+            VANJSKE POVEZNICE
+        </div>
+
+
+        <a
+            href="https://www.mup.gov.hr/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            MUP RH
+            <span class="external-icon">↗</span>
+        </a>
+
+
+        <a
+            href="https://www.cert.hr/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            CERT Hrvatska
+            <span class="external-icon">↗</span>
+        </a>
+
+
+        <a
+            href="https://www.europol.europa.eu/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Europol
+            <span class="external-icon">↗</span>
+        </a>
+
+
+        <a
+            href="https://www.enisa.europa.eu/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            ENISA
+            <span class="external-icon">↗</span>
+        </a>
+
+
+        <a
+            href="https://www.interpol.int/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            INTERPOL
+            <span class="external-icon">↗</span>
+        </a>
+
+
+        <a
+            href="https://www.cisa.gov/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            CISA
+            <span class="external-icon">↗</span>
+        </a>
+
+    </nav>
+
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero ident-hero">
+
+        <div class="hero-banner-image">
+
+            <img
+                src="7.jpg"
+                alt=""
+            >
+
+            <div class="hero-banner-title ident-title">
+
+                <span>
+                    Krađa
+                </span>
+
+                <strong>
+                    Identiteta
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         6 GUMBOVA
+         POSEBNA KLASA ZA ident.html
+    ====================================================== -->
+
+    <div
+        class="ident-page-buttons"
+        aria-label="Unutarnje poveznice"
+    >
+
+        <a href="index.html">
+            Home
+        </a>
+
+
+        <a href="prijetnje.html">
+            Računalne Prijetnje
+        </a>
+
+
+        <a href="phish.html">
+            Phishing
+        </a>
+
+
+        <a
+            href="ident.html"
+            class="ident-active"
+        >
+            Krađa Identiteta
+        </a>
+
+
+        <a href="dark.html">
+            Dark Web
+        </a>
+
+
+        <a href="byme.html">
+            Pomoć i Autor
+        </a>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         RAZMAK ISPOD BTNA
+    ====================================================== -->
+
+    <div class="ident-buttons-spacer"></div>
+
+
+
+    <!-- =====================================================
+         GLAVNI SADRŽAJ
+    ====================================================== -->
+
+    <main class="ident-content">
+
+
+        <h2 class="ident-section-title">
+            Elektronička krađa identiteta
+        </h2>
+
+
+
+        <div class="ident-text">
+
+
+            <!-- =================================================
+                 K1 SLIKA
+                 200 PX VISINE
+                 LIJEVO
+                 POSTOJEĆI ZOOM
+            ================================================== -->
+
+            <img
+                src="k1.jpg"
+                alt="Elektronička krađa identiteta"
+                class="ident-k1"
+                onclick="zoomImage(this)"
+            >
+
+
+
+            <!-- =================================================
+                 TEKST
+            ================================================== -->
+
+            <p>
+                Elektronička krađa identiteta jedan je od oblika zlouporabe
+                osobnih podataka koji se razvija usporedno s razvojem
+                interneta, računalnih sustava i digitalnih usluga. Identitet
+                pojedinca danas nije sadržan samo u osobnoj iskaznici,
+                putovnici ili drugim fizičkim dokumentima. Velik dio
+                identiteta nalazi se u digitalnom obliku i povezan je s
+                korisničkim računima, adresama elektroničke pošte,
+                telefonskim brojevima, društvenim mrežama, internetskim
+                trgovinama, bankarskim uslugama i različitim digitalnim
+                platformama.
+            </p>
+
+
+            <p>
+                Kada počinitelj neovlašteno pribavi dovoljno podataka o
+                određenoj osobi, može ih pokušati iskoristiti kako bi se
+                predstavio kao ta osoba. Cilj može biti pristup korisničkom
+                računu, preuzimanje profila, sklapanje ugovora, naručivanje
+                proizvoda, ostvarivanje financijske koristi ili izvođenje
+                drugih nezakonitih radnji. U nekim slučajevima žrtva krađe
+                identiteta u početku uopće ne zna da je njezin identitet
+                zloupotrijebljen.
+            </p>
+
+
+            <p>
+                Do podataka potrebnih za krađu identiteta može se doći na
+                različite načine. Jedan od čestih načina je phishing, pri
+                kojem počinitelj izrađuje lažnu poruku, internetsku stranicu
+                ili obrazac koji izgleda kao da pripada banci, državnoj
+                instituciji, poznatoj internetskoj trgovini ili drugoj
+                vjerodostojnoj organizaciji. Od korisnika se može tražiti
+                da upiše korisničko ime, lozinku, broj telefona, podatke
+                kartice ili druge osobne informacije.
+            </p>
+
+
+            <p>
+                Poseban problem predstavlja činjenica da ljudi svakodnevno
+                ostavljaju velik broj osobnih informacija na internetu.
+                Fotografije, ime i prezime, datum rođenja, mjesto stanovanja,
+                radno mjesto, telefonski broj i podaci o članovima obitelji
+                mogu biti dostupni putem društvenih mreža ili drugih javnih
+                izvora. Pojedinačno takvi podaci možda ne izgledaju
+                posebno opasno, ali njihovo povezivanje može počinitelju
+                omogućiti stvaranje vrlo detaljne slike o žrtvi.
+            </p>
+
+
+            <p>
+                Zlouporaba ukradenog identiteta može imati financijske,
+                pravne i osobne posljedice. Ako netko neovlašteno pristupi
+                korisničkom računu, može promijeniti podatke za prijavu,
+                ukloniti vlasnika računa ili ga koristiti za komunikaciju s
+                drugim osobama. Ako se ukradeni podaci iskoriste za
+                financijske transakcije, posljedice mogu uključivati
+                novčani gubitak i dugotrajan postupak dokazivanja da
+                transakcije nije izvršila stvarna osoba.
+            </p>
+
+
+            <p>
+                Krađa identiteta može se povezati i s lažnim predstavljanjem
+                na društvenim mrežama. Počinitelj može izraditi profil s
+                imenom i fotografijama druge osobe te se predstavljati kao
+                ona. Takav profil može se koristiti za slanje poruka,
+                pokušaje prijevare drugih korisnika, prikupljanje dodatnih
+                informacija ili narušavanje ugleda osobe čiji je identitet
+                iskorišten.
+            </p>
+
+
+            <p>
+                Poseban rizik predstavlja ponovno korištenje iste lozinke
+                na više internetskih usluga. Ako podaci za prijavu jedne
+                usluge budu kompromitirani, napadač može pokušati iste
+                podatke iskoristiti za pristup drugim računima. Zbog toga
+                je važno koristiti različite i dovoljno složene lozinke za
+                važne račune, a gdje god je moguće uključiti i višefaktorsku
+                autentifikaciju.
+            </p>
+
+
+            <p>
+                Višefaktorska autentifikacija predstavlja dodatni sloj
+                zaštite jer za prijavu nije dovoljna samo lozinka. Korisnik
+                može, primjerice, morati potvrditi prijavu putem mobilnog
+                uređaja, aplikacije za autentifikaciju ili drugog
+                sigurnosnog mehanizma. Na taj način kompromitirana lozinka
+                sama po sebi ne mora biti dovoljna za pristup računu.
+            </p>
+
+
+            <p>
+                Važan dio zaštite je i oprez pri primanju elektroničkih
+                poruka. Korisnik ne bi trebao automatski vjerovati poruci
+                samo zato što sadrži logotip poznate institucije ili izgleda
+                profesionalno. Potrebno je provjeriti adresu pošiljatelja,
+                internetsku adresu poveznice i zahtjev koji se postavlja
+                pred korisnika. Poseban oprez potreban je kada poruka
+                zahtijeva hitnu reakciju, unos povjerljivih podataka ili
+                otvaranje neočekivane datoteke.
+            </p>
+
+
+            <p>
+                Osobne podatke treba dijeliti samo kada za to postoji
+                opravdan razlog i kada korisnik zna kome ih daje. Prije
+                unosa podataka na internetsku stranicu korisno je provjeriti
+                njezinu adresu i sigurnost veze. Također je preporučljivo
+                redovito provjeravati aktivnosti na važnim korisničkim
+                računima kako bi se nepoznate prijave ili promjene mogle
+                što prije uočiti.
+            </p>
+
+
+            <p>
+                Ako osoba primijeti da je njezin račun preuzet, treba što
+                prije promijeniti lozinku, odjaviti nepoznate uređaje i
+                provjeriti sigurnosne postavke računa. Ako je ista lozinka
+                korištena na drugim servisima, potrebno ju je promijeniti i
+                tamo. U slučaju financijske zlouporabe potrebno je što prije
+                kontaktirati banku ili drugu financijsku instituciju.
+            </p>
+
+
+            <p>
+                Kod sumnje na ozbiljnu zlouporabu identiteta važno je sačuvati
+                dokaze. To mogu biti elektroničke poruke, poveznice,
+                snimke zaslona, obavijesti o prijavi, podaci o transakcijama
+                i druga komunikacija povezana sa slučajem. Takvi podaci
+                mogu biti korisni pri prijavi incidenta nadležnim
+                institucijama ili pružatelju usluge.
+            </p>
+
+
+            <p>
+                Posljedice krađe identiteta ne moraju biti samo financijske.
+                Žrtva može izgubiti pristup osobnim profilima, doživjeti
+                narušavanje privatnosti ili se suočiti s problemima koji
+                nastanu zbog radnji koje je počinio netko drugi. Zbog toga
+                zaštita digitalnog identiteta treba biti dio svakodnevne
+                digitalne sigurnosti, a ne samo reakcija nakon što se
+                incident već dogodio.
+            </p>
+
+
+            <p>
+                Posebnu pažnju treba posvetiti djeci i mladima koji često
+                koriste velik broj društvenih mreža i internetskih servisa.
+                Edukacija o privatnosti, sigurnim lozinkama, phishingu,
+                dijeljenju fotografija i prepoznavanju sumnjivih poruka
+                može značajno smanjiti mogućnost zlouporabe osobnih
+                podataka. Jednako je važno objasniti da fotografija ili
+                osobni podatak jednom objavljen na internetu može biti
+                kopiran i dalje distribuiran bez znanja osobe.
+            </p>
+
+
+            <p>
+                Elektronička krađa identiteta zato zahtijeva kombinaciju
+                tehničke zaštite i odgovornog ponašanja korisnika. Sigurni
+                uređaji, ažurirani operativni sustavi i aplikacije,
+                kvalitetne lozinke, višefaktorska autentifikacija i
+                pažljivo postupanje s porukama predstavljaju važne
+                elemente zaštite. Jednako je važna svijest o tome koje
+                informacije dijelimo i kome ih dajemo.
+            </p>
+
+
+            <p>
+                Digitalni identitet postao je važan dio svakodnevnog života.
+                Njegova zaštita nije samo pitanje zaštite jednog računa,
+                nego zaštite osobnih podataka, privatnosti, financija i
+                ugleda. Pravodobno prepoznavanje sumnjivih aktivnosti i
+                brzo reagiranje mogu smanjiti posljedice incidenta. Ako
+                postoji sumnja da je identitet zloupotrijebljen, incident
+                ne treba ignorirati, nego je potrebno poduzeti odgovarajuće
+                sigurnosne korake i obratiti se nadležnim institucijama.
+            </p>
+
+        </div>
+
+
+
+        <!-- =====================================================
+             NAPOMENA
+        ====================================================== -->
+
+        <section class="ident-contact-section">
+
+            <div class="ident-warning">
+
+                <h3>
+                    Napomena
+                </h3>
+
+                <p>
+                    U slučaju da sumnjate na krađu identiteta javite se
+                    Radnom Stolu Operationsu.
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                id="identContactButton"
+                class="contact-button"
+            >
+                JAVI SE
+            </button>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             ZASEBNA RSO ANIMACIJA
+        ====================================================== -->
+
+        <section class="ident-animation-section">
+
+            <div class="ident-flag">
+
+                <div class="ident-flag-inner">
+
+                    <div class="ident-flag-shield">
+
+                        <div class="ident-flag-rso">
+                            RSO
+                        </div>
+
+                    </div>
+
+
+                    <div class="ident-flag-name">
+                        Radni Stol operations
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             POVRATAK NA VRH
+        ====================================================== -->
+
+        <div class="ident-top-wrap">
+
+            <a
+                href="#top"
+                class="ident-top-button"
+                aria-label="Povratak na vrh"
+            >
+                ↑
+            </a>
+
+            <span>
+                Povratak na vrh
+            </span>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         KONTAKTNI MODAL
+    ====================================================== -->
+
+    <div
+        id="identContactModal"
+        class="contact-modal"
+        aria-hidden="true"
+    >
+
+        <div class="contact-modal-content">
+
+
+            <button
+                type="button"
+                id="identCloseContact"
+                class="contact-close"
+                aria-label="Zatvori"
+            >
+                ×
+            </button>
+
+
+            <h2>
+                Javi se
+            </h2>
+
+
+            <p>
+                Pošaljite poruku Radnom Stolu Operationsu.
+            </p>
+
+
+            <form id="identContactForm">
+
+
+                <label for="identContactName">
+                    Ime i prezime
+                </label>
+
+
+                <input
+                    type="text"
+                    id="identContactName"
+                    name="name"
+                    maxlength="100"
+                    required
+                >
+
+
+                <label for="identContactEmail">
+                    E-mail
+                </label>
+
+
+                <input
+                    type="email"
+                    id="identContactEmail"
+                    name="email"
+                    maxlength="150"
+                    required
+                >
+
+
+                <label for="identContactMessage">
+                    Poruka
+                </label>
+
+
+                <textarea
+                    id="identContactMessage"
+                    name="message"
+                    maxlength="500"
+                    required
+                ></textarea>
+
+
+                <div class="ident-message-counter">
+
+                    <span id="identMessageCounter">
+                        0
+                    </span>
+
+                    / 500
+
+                </div>
+
+
+                <div class="contact-actions">
+
+
+                    <button
+                        type="submit"
+                        class="contact-submit"
+                    >
+                        Pošalji
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="identClearContact"
+                        class="contact-clear"
+                    >
+                        Obriši
+                    </button>
+
+
+                </div>
+
+
+                <div
+                    id="identContactStatus"
+                    class="ident-contact-status"
+                    aria-live="polite"
+                ></div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         VANJSKE POVEZNICE
+    ====================================================== -->
+
+    <section class="official-section">
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <span>
+                    KORISNI IZVORI
+                </span>
+
+                <h2>
+                    Službene institucije
+                </h2>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="official-links">
+
+
+            <a
+                href="https://www.mup.gov.hr/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <strong>
+                    MUP RH
+                </strong>
+
+                <span>
+                    Ministarstvo unutarnjih poslova
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </a>
+
+
+
+            <a
+                href="https://www.cert.hr/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <strong>
+                    CERT Hrvatska
+                </strong>
+
+                <span>
+                    Nacionalni CERT
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </a>
+
+
+
+            <a
+                href="https://www.europol.europa.eu/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <strong>
+                    Europol
+                </strong>
+
+                <span>
+                    Europska policijska suradnja
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </a>
+
+
+
+            <a
+                href="https://www.enisa.europa.eu/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <strong>
+                    ENISA
+                </strong>
+
+                <span>
+                    Europska agencija za kibernetičku sigurnost
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </a>
+
+
+
+            <a
+                href="https://www.interpol.int/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <strong>
+                    INTERPOL
+                </strong>
+
+                <span>
+                    Međunarodna policijska suradnja
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </a>
+
+
+
+            <a
+                href="https://www.cisa.gov/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <strong>
+                    CISA
+                </strong>
+
+                <span>
+                    Kibernetička sigurnost i zaštita
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div>
+            © 2026 Kibernetički i računalni kriminal
+        </div>
+
+        <div>
+            Powered by Radni Stol Operations - Franjo
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         SCRIPT.JS
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+
+    <!-- =====================================================
+         JS SAMO ZA ident.html
+    ====================================================== -->
+
+    <script src="ident.js"></script>
+
+
+</body>
+</html>

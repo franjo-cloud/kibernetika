@@ -1,0 +1,1275 @@
+/* =====================================================
+   ident.css
+   DODATNI CSS SAMO ZA ident.html
+
+   style.css SE NE MIJENJA
+===================================================== */
+
+
+/* =====================================================
+   HERO
+   7.jpg ostaje pod kontrolom style.css
+===================================================== */
+
+.ident-hero {
+    margin-bottom: 0;
+}
+
+
+.ident-title {
+    text-shadow:
+        0 4px 15px rgba(0,0,0,.95),
+        0 0 20px rgba(0,0,0,.8);
+}
+
+
+.ident-title span {
+    color: #20eaff !important;
+
+    text-shadow:
+        0 4px 15px rgba(0,0,0,.95),
+        0 0 20px rgba(0,0,0,.8);
+}
+
+
+.ident-title strong {
+    color: #ffffff !important;
+
+    text-shadow:
+        0 4px 15px rgba(0,0,0,.95),
+        0 0 20px rgba(0,0,0,.8);
+}
+
+
+/* =====================================================
+   6 GUMBOVA
+   ISPOD HERO SLIKE I NASLOVA
+===================================================== */
+
+.ident-page-buttons {
+
+    width: 1400px;
+
+    max-width:
+        calc(100% - 40px);
+
+    margin:
+        20px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, 1fr);
+
+    gap: 12px;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+.ident-page-buttons a {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 48px;
+
+    padding:
+        10px 12px;
+
+    box-sizing: border-box;
+
+    border:
+        1px solid rgba(0,229,255,.55);
+
+    border-radius: 7px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(5,17,75,.95),
+            rgba(4,15,60,.90)
+        );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        all .25s ease;
+}
+
+
+.ident-page-buttons a:hover {
+
+    color: #06151f;
+
+    background:
+        #20eaff;
+
+    border-color:
+        #20eaff;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 18px
+        rgba(0,229,255,.30);
+}
+
+
+.ident-page-buttons a.ident-active {
+
+    color:
+        #20eaff;
+
+    border-color:
+        #20eaff;
+
+    background:
+        rgba(0,229,255,.10);
+
+    box-shadow:
+        0 0 12px
+        rgba(0,229,255,.12);
+}
+
+
+/* =====================================================
+   RAZMAK ISPOD 6 GUMBOVA
+===================================================== */
+
+.ident-buttons-spacer {
+
+    width: 100%;
+
+    height: 20px;
+}
+
+
+/* =====================================================
+   GLAVNI SADRŽAJ
+===================================================== */
+
+.ident-content {
+
+    width: 1400px;
+
+    max-width:
+        calc(100% - 40px);
+
+    margin:
+        0 auto 60px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   NASLOV:
+   Elektronička krađa identiteta
+
+   18 PX
+   SVJETLO PLAVI
+===================================================== */
+
+.ident-section-title {
+
+    margin:
+        0 0 20px;
+
+    color:
+        #20eaff;
+
+    font-size:
+        18px;
+
+    font-weight:
+        700;
+
+    line-height:
+        1.4;
+
+    text-shadow:
+        0 0 10px
+        rgba(0,229,255,.15);
+}
+
+
+/* =====================================================
+   GLAVNI TEKST
+   14 PX
+   BIJELI
+===================================================== */
+
+.ident-text {
+
+    width: 100%;
+
+    color:
+        #ffffff;
+
+    font-size:
+        14px;
+
+    line-height:
+        1.75;
+
+    text-align:
+        left;
+}
+
+
+.ident-text p {
+
+    width: 100%;
+
+    margin:
+        0 0 12px;
+
+    color:
+        #ffffff;
+
+    font-size:
+        14px;
+
+    line-height:
+        1.75;
+
+    text-align:
+        left;
+}
+
+
+/* =====================================================
+   K1 SLIKA
+
+   LIJEVO
+   VISINA 200 PX
+   10 PX OD TEKSTA
+===================================================== */
+
+.ident-k1 {
+
+    float:
+        left;
+
+    width:
+        auto;
+
+    height:
+        200px;
+
+    max-width:
+        45%;
+
+    margin:
+        0 10px 10px 0;
+
+    object-fit:
+        cover;
+
+    border:
+        1px solid
+        rgba(0,229,255,.55);
+
+    border-radius:
+        8px;
+
+    cursor:
+        pointer;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.ident-k1:hover {
+
+    transform:
+        scale(1.025);
+
+    box-shadow:
+        0 0 20px
+        rgba(0,229,255,.25);
+}
+
+
+/* =====================================================
+   CLEAR FLOAT
+===================================================== */
+
+.ident-text::after {
+
+    content:
+        "";
+
+    display:
+        block;
+
+    clear:
+        both;
+}
+
+
+/* =====================================================
+   KONTAKT
+===================================================== */
+
+.ident-contact-section {
+
+    text-align:
+        center;
+
+    margin:
+        40px 0 55px;
+}
+
+
+/* =====================================================
+   NAPOMENA
+===================================================== */
+
+.ident-warning {
+
+    width:
+        800px;
+
+    max-width:
+        calc(100% - 40px);
+
+    margin:
+        0 auto 20px;
+
+    padding:
+        25px 30px;
+
+    box-sizing:
+        border-box;
+
+    text-align:
+        center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(5,17,75,.82),
+            rgba(4,15,60,.72)
+        );
+
+    border:
+        1px solid
+        rgba(0,229,255,.55);
+
+    border-radius:
+        10px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,.28),
+
+        inset 0 0 20px
+        rgba(0,229,255,.05);
+}
+
+
+.ident-warning h3 {
+
+    margin:
+        0 0 12px;
+
+    color:
+        #fff000;
+
+    font-size:
+        18px;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,240,0,.25);
+}
+
+
+.ident-warning p {
+
+    margin:
+        0;
+
+    color:
+        #ffffff;
+
+    font-size:
+        12px;
+
+    line-height:
+        1.7;
+}
+
+
+/* =====================================================
+   GUMB JAVI SE
+===================================================== */
+
+.ident-contact-section
+.contact-button {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    min-width:
+        145px;
+
+    min-height:
+        48px;
+
+    padding:
+        12px 24px;
+
+    border:
+        1px solid
+        #00e5ff;
+
+    border-radius:
+        7px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #0b2940,
+            #06151f
+        );
+
+    color:
+        #ffffff;
+
+    font-size:
+        14px;
+
+    font-weight:
+        700;
+
+    cursor:
+        pointer;
+
+    transition:
+        .25s ease;
+}
+
+
+.ident-contact-section
+.contact-button:hover {
+
+    color:
+        #06151f;
+
+    background:
+        #20eaff;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 20px
+        rgba(0,229,255,.25);
+}
+
+
+/* =====================================================
+   RSO ANIMACIJA
+   400 X 200 PX
+
+   SAMO ident.html
+===================================================== */
+
+.ident-animation-section {
+
+    width:
+        100%;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    margin:
+        35px 0 45px;
+}
+
+
+/* =====================================================
+   PRAVOKUTNIK / ZASTAVA
+===================================================== */
+
+.ident-flag {
+
+    position:
+        relative;
+
+    width:
+        400px;
+
+    height:
+        200px;
+
+    overflow:
+        hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            #061a3a,
+            #07145c,
+            #003366
+        );
+
+    border:
+        1px solid
+        #20eaff;
+
+    border-radius:
+        6px;
+
+    box-shadow:
+        0 0 25px
+        rgba(0,229,255,.22),
+
+        inset 0 0 25px
+        rgba(0,229,255,.08);
+
+    transform-origin:
+        left center;
+
+    animation:
+        identFlagWave
+        2.8s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   SVJETLOSNI EFEKT ZASTAVE
+===================================================== */
+
+.ident-flag::before {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    background:
+        linear-gradient(
+            110deg,
+            transparent 0%,
+            rgba(255,255,255,.04) 25%,
+            rgba(255,255,255,.10) 50%,
+            rgba(255,255,255,.04) 75%,
+            transparent 100%
+        );
+
+    background-size:
+        220% 100%;
+
+    animation:
+        identFlagLight
+        2.8s
+        ease-in-out
+        infinite;
+
+    pointer-events:
+        none;
+}
+
+
+/* =====================================================
+   ELEMENTI UNUTAR ZASTAVE
+===================================================== */
+
+.ident-flag-inner {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        8px;
+
+    transform-origin:
+        center center;
+
+    animation:
+        identFlagElements
+        2.8s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   ŠTIT
+===================================================== */
+
+.ident-flag-shield {
+
+    position:
+        relative;
+
+    width:
+        82px;
+
+    height:
+        98px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff000,
+            #d9c900
+        );
+
+    clip-path:
+        polygon(
+            50% 0%,
+            92% 14%,
+            88% 61%,
+            74% 79%,
+            50% 100%,
+            26% 79%,
+            12% 61%,
+            8% 14%
+        );
+
+    filter:
+        drop-shadow(
+            0 0 8px
+            rgba(255,240,0,.35)
+        );
+}
+
+
+/* =====================================================
+   RSO SLOVA U ŠTITU
+===================================================== */
+
+.ident-flag-rso {
+
+    color:
+        #07145c;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size:
+        24px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        1px;
+}
+
+
+/* =====================================================
+   TEKST ISPOD ŠTITA
+===================================================== */
+
+.ident-flag-name {
+
+    color:
+        #ffffff;
+
+    font-size:
+        15px;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        .5px;
+
+    text-align:
+        center;
+
+    text-shadow:
+        0 2px 8px
+        rgba(0,0,0,.8);
+}
+
+
+/* =====================================================
+   GLAVNO VIJORENJE
+===================================================== */
+
+@keyframes identFlagWave {
+
+    0% {
+
+        transform:
+            perspective(700px)
+            rotateY(0deg)
+            skewY(0deg);
+
+    }
+
+    25% {
+
+        transform:
+            perspective(700px)
+            rotateY(-3deg)
+            skewY(1deg);
+
+    }
+
+    50% {
+
+        transform:
+            perspective(700px)
+            rotateY(0deg)
+            skewY(0deg);
+
+    }
+
+    75% {
+
+        transform:
+            perspective(700px)
+            rotateY(3deg)
+            skewY(-1deg);
+
+    }
+
+    100% {
+
+        transform:
+            perspective(700px)
+            rotateY(0deg)
+            skewY(0deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   VIJORENJE ŠTITA I TEKSTA
+===================================================== */
+
+@keyframes identFlagElements {
+
+    0% {
+
+        transform:
+            translateX(0)
+            rotate(0deg);
+
+    }
+
+    25% {
+
+        transform:
+            translateX(-3px)
+            rotate(-1deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateX(0)
+            rotate(0deg);
+
+    }
+
+    75% {
+
+        transform:
+            translateX(3px)
+            rotate(1deg);
+
+    }
+
+    100% {
+
+        transform:
+            translateX(0)
+            rotate(0deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   SVJETLOSNI VAL
+===================================================== */
+
+@keyframes identFlagLight {
+
+    0% {
+
+        background-position:
+            100% 0;
+
+    }
+
+    50% {
+
+        background-position:
+            0% 0;
+
+    }
+
+    100% {
+
+        background-position:
+            100% 0;
+
+    }
+
+}
+
+
+/* =====================================================
+   POVRATAK NA VRH
+===================================================== */
+
+.ident-top-wrap {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        12px;
+
+    margin:
+        10px 0 70px;
+
+    color:
+        #ffffff;
+
+    font-size:
+        13px;
+}
+
+
+.ident-top-button {
+
+    width:
+        52px;
+
+    height:
+        52px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    box-sizing:
+        border-box;
+
+    border:
+        1px solid
+        #00e5ff;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(5,17,75,.85);
+
+    color:
+        #20eaff;
+
+    text-decoration:
+        none;
+
+    font-size:
+        30px;
+
+    line-height:
+        1;
+
+    box-shadow:
+        0 0 16px
+        rgba(0,229,255,.18);
+
+    transition:
+        .25s ease;
+}
+
+
+.ident-top-button:hover {
+
+    color:
+        #06151f;
+
+    background:
+        #20eaff;
+
+    transform:
+        translateY(-3px);
+}
+
+
+/* =====================================================
+   KONTAKT MODAL
+===================================================== */
+
+#identContactModal {
+
+    display:
+        none;
+}
+
+
+#identContactModal.ident-modal-open {
+
+    display:
+        flex;
+}
+
+
+.ident-contact-status {
+
+    margin-top:
+        15px;
+
+    color:
+        #20eaff;
+
+    font-size:
+        13px;
+
+    text-align:
+        center;
+}
+
+
+.ident-message-counter {
+
+    margin-top:
+        5px;
+
+    color:
+        #9fb6c8;
+
+    font-size:
+        11px;
+
+    text-align:
+        right;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .ident-page-buttons {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILNI PRIKAZ
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .ident-page-buttons {
+
+        width:
+            calc(100% - 24px);
+
+        max-width:
+            calc(100% - 24px);
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap:
+            10px;
+
+        margin-top:
+            20px;
+
+    }
+
+
+    .ident-content {
+
+        width:
+            calc(100% - 24px);
+
+        max-width:
+            calc(100% - 24px);
+
+    }
+
+
+    .ident-section-title {
+
+        font-size:
+            18px;
+
+    }
+
+
+    .ident-text,
+    .ident-text p {
+
+        font-size:
+            14px;
+
+    }
+
+
+    .ident-k1 {
+
+        height:
+            200px;
+
+        max-width:
+            48%;
+
+    }
+
+
+    .ident-warning {
+
+        max-width:
+            calc(100% - 24px);
+
+        padding:
+            20px;
+
+    }
+
+
+    .ident-flag {
+
+        width:
+            400px;
+
+        max-width:
+            calc(100vw - 30px);
+
+        height:
+            200px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MALI MOBITELI
+===================================================== */
+
+@media (max-width: 550px) {
+
+    .ident-page-buttons {
+
+        width:
+            calc(100% - 24px);
+
+        max-width:
+            calc(100% - 24px);
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            8px;
+
+        margin-top:
+            20px;
+
+    }
+
+
+    .ident-page-buttons a {
+
+        min-height:
+            46px;
+
+        font-size:
+            13px;
+
+    }
+
+
+    .ident-content {
+
+        width:
+            calc(100% - 24px);
+
+        max-width:
+            calc(100% - 24px);
+
+    }
+
+
+    .ident-section-title {
+
+        font-size:
+            18px;
+
+    }
+
+
+    .ident-text,
+    .ident-text p {
+
+        font-size:
+            14px;
+
+        line-height:
+            1.7;
+
+    }
+
+
+    .ident-k1 {
+
+        float:
+            none;
+
+        display:
+            block;
+
+        width:
+            100%;
+
+        max-width:
+            100%;
+
+        height:
+            200px;
+
+        margin:
+            0 auto 15px;
+
+    }
+
+
+    .ident-warning {
+
+        max-width:
+            calc(100% - 24px);
+
+        padding:
+            20px 15px;
+
+    }
+
+
+    .ident-flag {
+
+        width:
+            calc(100vw - 30px);
+
+        max-width:
+            calc(100vw - 30px);
+
+        height:
+            200px;
+
+    }
+
+
+    .ident-flag-name {
+
+        font-size:
+            14px;
+
+    }
+
+
+    .ident-top-wrap {
+
+        margin-bottom:
+            55px;
+
+    }
+
+}

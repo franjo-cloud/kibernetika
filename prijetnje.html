@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Računalne prijetnje - informacije o računalnom kriminalu, phishingu, krađi identiteta i zaštiti.">
+
+    <title>Računalne prijetnje | Kibernetički i računalni kriminal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="site-header">
+
+    <div class="header-inner">
+
+        <div class="institution">
+
+            <div class="shield">
+                <div class="shield-rs">RS</div>
+            </div>
+
+            <div class="institution-name">
+
+                <span>
+                    Powered by
+                </span>
+
+                <strong>
+                    Radni Stol Operations - Franjo
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <nav class="main-nav" id="mainNav">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="prijetnje.html" class="active">
+                Računalne Prijetnje
+            </a>
+
+            <a href="phish.html">
+                Phishing
+            </a>
+
+            <a href="ident.html">
+                Krađa Identiteta
+            </a>
+
+            <a href="dark.html">
+                Dark Web
+            </a>
+
+            <a href="byme.html">
+                Pomoć i Autor
+            </a>
+
+        </nav>
+
+
+        <button
+            id="menuButton"
+            class="menu-button"
+            type="button"
+            aria-label="Otvori izbornik"
+            aria-expanded="false">
+
+            RS
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     MOBILNI IZBORNIK
+===================================================== -->
+
+<nav
+    id="mobileMenu"
+    class="mobile-menu"
+    aria-hidden="true">
+
+    <div class="mobile-menu-title">
+        IZBORNIK
+    </div>
+
+
+    <a href="index.html">
+
+        <span class="menu-icon">
+            ⌂
+        </span>
+
+        Home
+
+    </a>
+
+
+    <a href="prijetnje.html">
+
+        <span class="menu-icon">
+            ⇩
+        </span>
+
+        Računalne Prijetnje
+
+    </a>
+
+
+    <a href="phish.html">
+
+        <span class="menu-icon">
+            ⚠
+        </span>
+
+        Phishing
+
+    </a>
+
+
+    <a href="ident.html">
+
+        <span class="menu-icon">
+            ●
+        </span>
+
+        Krađa Identiteta
+
+    </a>
+
+
+    <a href="dark.html">
+
+        <span class="menu-icon">
+            ◈
+        </span>
+
+        Dark Web
+
+    </a>
+
+
+    <a href="byme.html">
+
+        <span class="menu-icon">
+            !
+        </span>
+
+        Pomoć i Autor
+
+    </a>
+
+
+    <div class="mobile-menu-line"></div>
+
+
+    <div class="mobile-menu-title">
+        VANJSKE POVEZNICE
+    </div>
+
+
+    <a
+        href="https://www.mup.gov.hr/"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        MUP RH
+
+        <span class="external-icon">
+            ↗
+        </span>
+
+    </a>
+
+
+    <a
+        href="https://www.cert.hr/"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        CERT Hrvatska
+
+        <span class="external-icon">
+            ↗
+        </span>
+
+    </a>
+
+
+    <a
+        href="https://www.europol.europa.eu/"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        Europol
+
+        <span class="external-icon">
+            ↗
+        </span>
+
+    </a>
+
+
+    <a
+        href="https://www.enisa.europa.eu/"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        ENISA
+
+        <span class="external-icon">
+            ↗
+        </span>
+
+    </a>
+
+
+    <a
+        href="https://www.interpol.int/"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        INTERPOL
+
+        <span class="external-icon">
+            ↗
+        </span>
+
+    </a>
+
+
+    <a
+        href="https://www.cisa.gov/"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        CISA
+
+        <span class="external-icon">
+            ↗
+        </span>
+
+    </a>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+    <div class="hero-image hero-banner-image">
+
+        <img
+            src="7.jpg"
+            alt="Kibernetički svijet">
+
+
+        <div
+            class="hero-banner-title"
+            style="
+                text-shadow:
+                0 4px 15px rgba(0,0,0,.95),
+                0 0 20px rgba(0,0,0,.8);
+            ">
+
+            <span
+                style="
+                    color:#20eaff;
+                    text-shadow:
+                    0 4px 15px rgba(0,0,0,.95),
+                    0 0 20px rgba(0,0,0,.8);
+                ">
+
+                Računalne
+
+            </span>
+
+
+            <strong
+                style="
+                    color:#ffffff;
+                    text-shadow:
+                    0 4px 15px rgba(0,0,0,.95),
+                    0 0 20px rgba(0,0,0,.8);
+                ">
+
+                Prijetnje
+
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     6 GUMBOVA ISPOD SLIKE
+===================================================== -->
+
+<nav class="quick-navigation">
+
+    <a href="index.html">
+        Home
+    </a>
+
+
+    <a href="prijetnje.html">
+        Računalne Prijetnje
+    </a>
+
+
+    <a href="phish.html">
+        Phishing
+    </a>
+
+
+    <a href="ident.html">
+        Krađa Identiteta
+    </a>
+
+
+    <a href="dark.html">
+        Dark Web
+    </a>
+
+
+    <a href="byme.html">
+        Pomoć i Autor
+    </a>
+
+</nav>
+
+
+
+<!-- =====================================================
+     GLAVNI SADRŽAJ
+===================================================== -->
+
+<main>
+
+
+<!-- =====================================================
+     NASLOV
+===================================================== -->
+
+<section class="threat-title-section">
+
+    <h1>
+        Računalne prijetnje
+    </h1>
+
+</section>
+
+
+
+<!-- =====================================================
+     TEKST
+===================================================== -->
+
+<section class="threat-article">
+
+
+    <h2>
+        1. Računalne prijetnje i prijevare
+    </h2>
+
+    <p>
+        Računalne prijetnje i prijevare koriste digitalne tehnologije
+        kako bi korisniku prouzročile štetu. Napadači mogu pokušati
+        ukrasti novac, podatke ili pristup korisničkim računima.
+        Posebno su česte lažne poruke, web stranice i ponude.
+        Oprez i provjera izvora mogu značajno smanjiti rizik.
+    </p>
+
+
+
+    <h2>
+        2. Phishing
+    </h2>
+
+    <p>
+        Phishing je oblik prijevare u kojem se napadač predstavlja
+        kao pouzdana osoba, tvrtka ili institucija. Cilj je korisnika
+        navesti na otkrivanje lozinke, podataka kartice ili drugih
+        osobnih podataka. Prije otvaranja poveznice potrebno je
+        provjeriti pošiljatelja i adresu web stranice.
+    </p>
+
+
+
+    <h2>
+        3. Krađa identiteta preko računala
+    </h2>
+
+    <p>
+        Krađa identiteta može nastati kada neovlaštena osoba pribavi
+        dovoljno osobnih podataka za lažno predstavljanje. Takvi
+        podaci mogu uključivati ime, adresu, broj telefona ili podatke
+        korisničkih računa. Zaštita računa i oprez pri dijeljenju
+        osobnih podataka važan su dio sigurnosti.
+    </p>
+
+
+
+    <h2>
+        4. Krađa podataka instalacijom keylogera
+    </h2>
+
+    <p>
+        Keylogger može bilježiti unos tipki na računalu i time
+        omogućiti prikupljanje osjetljivih podataka. Zlonamjerni
+        program može dospjeti na računalo putem sumnjivih datoteka,
+        poveznica ili programa. Važno je koristiti ažurirani sigurnosni
+        softver i instalirati programe iz pouzdanih izvora.
+    </p>
+
+
+
+    <h2>
+        5. Računalna prevara
+    </h2>
+
+    <p>
+        Računalna prevara može uključivati lažne internetske trgovine,
+        lažne nagradne igre, manipulaciju plaćanjem i lažno
+        predstavljanje. Napadač pokušava stvoriti osjećaj hitnosti
+        kako bi korisnik donio odluku bez provjere. Provjera podataka
+        i korištenje sigurnih načina plaćanja mogu smanjiti mogućnost
+        prijevare.
+    </p>
+
+
+
+    <h2>
+        6. Opasnosti Dark Weba
+    </h2>
+
+    <p>
+        Dark Web je dio interneta kojem se pristupa posebnim mrežama
+        i alatima. Sam pristup ne znači automatski počinjenje kaznenog
+        djela, ali se ondje mogu pojaviti sadržaji i aktivnosti povezani
+        s kriminalom. Korisnik treba biti posebno oprezan s nepoznatim
+        sadržajima, datotekama i komunikacijom.
+    </p>
+
+
+
+    <h2>
+        7. Zlonamjerni programi
+    </h2>
+
+    <p>
+        Zlonamjerni programi mogu biti namijenjeni krađi podataka,
+        oštećivanju sustava ili neovlaštenom pristupu računalu.
+        Mogu se širiti putem privitaka elektroničke pošte, sumnjivih
+        poveznica, neprovjerenih programa i kompromitiranih web stranica.
+        Ažuriranje operacijskog sustava i sigurnosnih programa važan
+        je dio zaštite.
+    </p>
+
+
+
+    <h2>
+        8. Krađa lozinki
+    </h2>
+
+    <p>
+        Krađa lozinki jedan je od čestih ciljeva računalnih napada.
+        Napadači mogu pokušati pribaviti lozinke putem phishing poruka,
+        zlonamjernih programa ili lažnih stranica za prijavu.
+        Preporučuje se koristiti različite i dovoljno složene lozinke
+        te uključiti višestruku autentifikaciju kada je dostupna.
+    </p>
+
+
+
+    <h2>
+        9. Socijalni inženjering
+    </h2>
+
+    <p>
+        Socijalni inženjering koristi manipulaciju korisnikom kako bi
+        ga se navelo na otkrivanje informacija ili izvršavanje određene
+        radnje. Napadač se može predstaviti kao službena osoba,
+        zaposlenik tvrtke ili poznanik. Oprez i provjera identiteta
+        osobe koja traži podatke mogu smanjiti rizik.
+    </p>
+
+
+
+    <h2>
+        10. Zaštita od računalnih prijetnji
+    </h2>
+
+    <p>
+        Zaštita uključuje korištenje ažuriranog operacijskog sustava,
+        sigurnosnog softvera, kvalitetnih lozinki i višestruke
+        autentifikacije. Potrebno je pažljivo provjeravati poruke,
+        poveznice i datoteke te izbjegavati instalaciju programa
+        iz nepouzdanih izvora.
+    </p>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     GALERIJA
+===================================================== -->
+
+<section class="threat-gallery-section">
+
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                DIGITALNA SIGURNOST
+            </span>
+
+            <h2>
+                Računalne prijetnje
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="threat-gallery">
+
+
+        <img
+            src="5.jpg"
+            alt="Računalne prijetnje 1"
+            onclick="zoomImage(this)">
+
+
+        <img
+            src="6.jpg"
+            alt="Računalne prijetnje 2"
+            onclick="zoomImage(this)">
+
+
+        <img
+            src="8.jpg"
+            alt="Računalne prijetnje 3"
+            onclick="zoomImage(this)">
+
+
+        <img
+            src="9.jpg"
+            alt="Računalne prijetnje 4"
+            onclick="zoomImage(this)">
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     VIDEI
+===================================================== -->
+
+<section class="threat-video-section">
+
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                EDUKACIJA
+            </span>
+
+            <h2>
+                Video sadržaj
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="threat-video-grid">
+
+
+        <!-- VIDEO 1 -->
+
+        <div class="threat-video-box">
+
+            <video
+                id="video1"
+                preload="metadata">
+
+                <source
+                    src="a.mp4"
+                    type="video/mp4">
+
+                Vaš preglednik ne podržava video.
+
+            </video>
+
+
+            <div class="video-controls">
+
+                <button
+                    type="button"
+                    onclick="playVideo('video1')">
+                    Play
+                </button>
+
+                <button
+                    type="button"
+                    onclick="pauseVideo('video1')">
+                    Pause
+                </button>
+
+                <button
+                    type="button"
+                    onclick="stopVideo('video1')">
+                    Stop
+                </button>
+
+                <button
+                    type="button"
+                    onclick="fullscreenVideo('video1')">
+                    Full Screen
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- VIDEO 2 -->
+
+        <div class="threat-video-box">
+
+            <video
+                id="video2"
+                preload="metadata">
+
+                <source
+                    src="b.mp4"
+                    type="video/mp4">
+
+                Vaš preglednik ne podržava video.
+
+            </video>
+
+
+            <div class="video-controls">
+
+                <button
+                    type="button"
+                    onclick="playVideo('video2')">
+                    Play
+                </button>
+
+                <button
+                    type="button"
+                    onclick="pauseVideo('video2')">
+                    Pause
+                </button>
+
+                <button
+                    type="button"
+                    onclick="stopVideo('video2')">
+                    Stop
+                </button>
+
+                <button
+                    type="button"
+                    onclick="fullscreenVideo('video2')">
+                    Full Screen
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- VIDEO 3 -->
+
+        <div class="threat-video-box">
+
+            <video
+                id="video3"
+                preload="metadata">
+
+                <source
+                    src="c.mp4"
+                    type="video/mp4">
+
+                Vaš preglednik ne podržava video.
+
+            </video>
+
+
+            <div class="video-controls">
+
+                <button
+                    type="button"
+                    onclick="playVideo('video3')">
+                    Play
+                </button>
+
+                <button
+                    type="button"
+                    onclick="pauseVideo('video3')">
+                    Pause
+                </button>
+
+                <button
+                    type="button"
+                    onclick="stopVideo('video3')">
+                    Stop
+                </button>
+
+                <button
+                    type="button"
+                    onclick="fullscreenVideo('video3')">
+                    Full Screen
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- VIDEO 4 -->
+
+        <div class="threat-video-box">
+
+            <video
+                id="video4"
+                preload="metadata">
+
+                <source
+                    src="d.mp4"
+                    type="video/mp4">
+
+                Vaš preglednik ne podržava video.
+
+            </video>
+
+
+            <div class="video-controls">
+
+                <button
+                    type="button"
+                    onclick="playVideo('video4')">
+                    Play
+                </button>
+
+                <button
+                    type="button"
+                    onclick="pauseVideo('video4')">
+                    Pause
+                </button>
+
+                <button
+                    type="button"
+                    onclick="stopVideo('video4')">
+                    Stop
+                </button>
+
+                <button
+                    type="button"
+                    onclick="fullscreenVideo('video4')">
+                    Full Screen
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     YOUTUBE
+===================================================== -->
+
+<section class="youtube-section">
+
+    <h2>
+        Edukativni YouTube video
+    </h2>
+
+
+    <p>
+        Dodatni sadržaj o računalnim prijetnjama i sigurnosti.
+    </p>
+
+
+    <div
+        class="youtube-video-wrapper"
+        style="margin:20px auto;">
+
+        <iframe
+            src="https://www.youtube.com/embed/1Luh3tBH-8I"
+            title="YouTube video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+
+    <p>
+
+        <a
+            href="https://youtu.be/1Luh3tBH-8I?is=qbeMIASqho_E8H0k"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Otvori video na YouTubeu ↗
+
+        </a>
+
+    </p>
+
+</section>
+
+
+
+<!-- =====================================================
+     LOADING... STEALING DATA
+===================================================== -->
+
+<section class="loading-threat-section">
+
+    <h2>
+        Loading... Stealing data
+    </h2>
+
+
+    <div class="loading-bar-container">
+
+        <div
+            id="dataLoadingBar"
+            class="data-loading-bar">
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     POVRATAK NA VRH
+===================================================== -->
+
+<section class="back-to-top-section">
+
+    <button
+        id="backToTop"
+        class="back-to-top-button"
+        type="button"
+        aria-label="Povratak na vrh">
+
+        ↑
+
+    </button>
+
+
+    <span>
+        Povratak na vrh
+    </span>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLUŽBENE POVEZNICE
+     ISTE KAO U INDEX.HTML
+===================================================== -->
+
+<section class="official-section">
+
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                KORISNI IZVORI
+            </span>
+
+
+            <h2>
+                Službene institucije
+            </h2>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="official-links">
+
+
+        <!-- MUP -->
+
+        <a
+            href="https://www.mup.gov.hr/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <strong>
+                MUP RH
+            </strong>
+
+            <span>
+                Ministarstvo unutarnjih poslova
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </a>
+
+
+
+        <!-- EUROPOL -->
+
+        <a
+            href="https://www.europol.europa.eu/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <strong>
+                Europol
+            </strong>
+
+            <span>
+                Europska policijska suradnja
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </a>
+
+
+
+        <!-- CERT -->
+
+        <a
+            href="https://www.cert.hr/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <strong>
+                CERT Hrvatska
+            </strong>
+
+            <span>
+                Nacionalni CERT
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </a>
+
+
+
+        <!-- ENISA -->
+
+        <a
+            href="https://www.enisa.europa.eu/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <strong>
+                ENISA
+            </strong>
+
+            <span>
+                Europska agencija za kibernetičku sigurnost
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </a>
+
+
+
+        <!-- INTERPOL -->
+
+        <a
+            href="https://www.interpol.int/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <strong>
+                INTERPOL
+            </strong>
+
+            <span>
+                Međunarodna policijska suradnja
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </a>
+
+
+
+        <!-- CISA -->
+
+        <a
+            href="https://www.cisa.gov/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <strong>
+                CISA
+            </strong>
+
+            <span>
+                Kibernetička sigurnost i zaštita
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+
+    <div class="footer-inner">
+
+
+        <div>
+
+            <strong>
+                KIBERNETIČKI I RAČUNALNI KRIMINAL
+            </strong>
+
+
+            <p>
+                Informacije o kibernetičkoj sigurnosti
+                i računalnom kriminalu.
+            </p>
+
+        </div>
+
+
+        <div class="footer-right">
+
+            <span>
+                Powered by
+            </span>
+
+
+            <strong>
+                Radni Stol Operation - Franjo 2026.
+            </strong>
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
+
+
+
+<!-- =====================================================
+     VIDEO KONTROLE
+===================================================== -->
+
+<script>
+
+function playVideo(id) {
+
+    const video = document.getElementById(id);
+
+    if (video) {
+        video.play();
+    }
+
+}
+
+
+function pauseVideo(id) {
+
+    const video = document.getElementById(id);
+
+    if (video) {
+        video.pause();
+    }
+
+}
+
+
+function stopVideo(id) {
+
+    const video = document.getElementById(id);
+
+    if (video) {
+
+        video.pause();
+
+        video.currentTime = 0;
+
+    }
+
+}
+
+
+function fullscreenVideo(id) {
+
+    const video = document.getElementById(id);
+
+    if (!video) {
+        return;
+    }
+
+
+    if (video.requestFullscreen) {
+
+        video.requestFullscreen();
+
+    }
+    else if (video.webkitRequestFullscreen) {
+
+        video.webkitRequestFullscreen();
+
+    }
+    else if (video.msRequestFullscreen) {
+
+        video.msRequestFullscreen();
+
+    }
+
+}
+
+
+
+/* =====================================================
+   LOADING BAR
+===================================================== */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        const loadingBar =
+            document.getElementById("dataLoadingBar");
+
+
+        if (!loadingBar) {
+            return;
+        }
+
+
+        let progress = 0;
+
+
+        const loadingInterval =
+            setInterval(
+                function () {
+
+                    progress += 1;
+
+                    loadingBar.style.width =
+                        progress + "%";
+
+
+                    if (progress >= 100) {
+
+                        clearInterval(
+                            loadingInterval
+                        );
+
+                    }
+
+                },
+                100
+            );
+
+    }
+);
+
+
+
+/* =====================================================
+   POVRATAK NA VRH
+===================================================== */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        const backToTop =
+            document.getElementById("backToTop");
+
+
+        if (backToTop) {
+
+            backToTop.addEventListener(
+                "click",
+                function () {
+
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+
+                }
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+
+</body>
+
+</html>

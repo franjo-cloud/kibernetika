@@ -1,0 +1,1210 @@
+/* =========================================================
+   BYME.CSS
+   STRANICA: POMOĆ I AUTOR
+   ========================================================= */
+
+
+/* =========================================================
+   OSNOVNA POSTAVKA
+========================================================= */
+
+.byme-page-buttons,
+.byme-author-section,
+.byme-contact-section,
+.byme-location-section,
+.byme-ai-section {
+    width: 1400px;
+    max-width: calc(100% - 40px);
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ŠEST GLAVNIH GUMBA
+========================================================= */
+
+.byme-page-buttons {
+    margin-top: 25px;
+    margin-bottom: 45px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+
+.byme-page-buttons a {
+    min-width: 0;
+    min-height: 52px;
+
+    padding: 12px 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 1.25;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(4, 15, 60, 0.95),
+            rgba(7, 20, 92, 0.85)
+        );
+
+    border:
+        1px solid rgba(0, 229, 255, 0.55);
+
+    border-radius: 7px;
+
+    box-shadow:
+        0 0 12px rgba(0, 229, 255, 0.10);
+
+    transition:
+        transform 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.byme-page-buttons a:hover {
+    color: #20eaff;
+
+    border-color: #20eaff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 18px rgba(0, 229, 255, 0.28);
+}
+
+
+.byme-page-buttons a.active {
+    color: #00102c;
+
+    background:
+        #20eaff;
+
+    border-color:
+        #20eaff;
+
+    box-shadow:
+        0 0 20px rgba(0, 229, 255, 0.40);
+}
+
+
+/* =========================================================
+   SEKCIJE
+========================================================= */
+
+.byme-author-section,
+.byme-contact-section,
+.byme-location-section,
+.byme-ai-section {
+    margin-bottom: 70px;
+}
+
+
+/* =========================================================
+   NASLOVI SEKCIJA
+========================================================= */
+
+.byme-author-section .section-heading,
+.byme-contact-section .section-heading,
+.byme-location-section .section-heading,
+.byme-ai-section .section-heading {
+    margin-bottom: 25px;
+}
+
+
+.byme-author-section .section-heading span,
+.byme-contact-section .section-heading span,
+.byme-location-section .section-heading span,
+.byme-ai-section .section-heading span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #20eaff;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+}
+
+
+.byme-author-section .section-heading h2,
+.byme-contact-section .section-heading h2,
+.byme-location-section .section-heading h2,
+.byme-ai-section .section-heading h2 {
+    margin: 0;
+
+    color: #20eaff;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 30px;
+
+    font-weight: 500;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================================
+   O MENI - KONTEJNER
+========================================================= */
+
+.byme-author-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 30px;
+
+    background:
+        rgba(4, 15, 60, 0.72);
+
+    border:
+        1px solid rgba(0, 229, 255, 0.35);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 25px rgba(0, 229, 255, 0.08);
+}
+
+
+.byme-author-card p {
+    margin: 0 0 18px;
+
+    color: #ffffff;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+.byme-author-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+.byme-author-card strong {
+    color: #20eaff;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   KONTAKT
+========================================================= */
+
+.byme-contact-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: flex-start;
+
+    gap: 35px;
+
+    padding: 28px 30px;
+
+    background:
+        rgba(4, 15, 60, 0.72);
+
+    border:
+        1px solid rgba(0, 229, 255, 0.35);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 25px rgba(0, 229, 255, 0.08);
+}
+
+
+.byme-contact-item {
+    min-width: 230px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    box-sizing: border-box;
+}
+
+
+.byme-contact-item strong {
+    color: #20eaff;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+}
+
+
+.byme-contact-item a {
+    color: #ffffff !important;
+
+    text-decoration: none;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.4;
+
+    transition:
+        color 0.2s ease;
+}
+
+
+.byme-contact-item a:hover {
+    color: #20eaff !important;
+}
+
+
+/* =========================================================
+   LOKACIJA
+========================================================= */
+
+.byme-location-section {
+    text-align: left;
+}
+
+
+.map-description {
+    width: 100%;
+
+    margin-bottom: 20px;
+
+    box-sizing: border-box;
+}
+
+
+.map-description p {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+.byme-map-wrapper {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAPA 400 x 400
+========================================================= */
+
+.byme-map-box {
+    position: relative;
+
+    width: 400px;
+
+    height: 400px;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    background:
+        #06151f;
+
+    border:
+        1px solid rgba(0, 229, 255, 0.55);
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 25px rgba(0, 229, 255, 0.18);
+}
+
+
+/* =========================================================
+   GOOGLE MAPS IFRAME
+========================================================= */
+
+.byme-map-iframe {
+    display: block;
+
+    width: 400px;
+
+    height: 400px;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    border: 0;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+
+/* =========================================================
+   SVJETLOPLAVI KRUG
+   R = 10 PX
+   PROMJER = 20 PX
+
+   Napomena:
+   Kod iframe Google Mapsa krug je vizualni indikator
+   preko središta iframea.
+========================================================= */
+
+.byme-map-circle {
+    position: absolute;
+
+    left: 50%;
+
+    top: 50%;
+
+    width: 20px;
+
+    height: 20px;
+
+    transform:
+        translate(-50%, -50%);
+
+    box-sizing: border-box;
+
+    border-radius: 50%;
+
+    background:
+        #20eaff;
+
+    border:
+        2px solid #ffffff;
+
+    box-shadow:
+        0 0 8px #20eaff,
+        0 0 16px rgba(32, 234, 255, 0.75);
+
+    pointer-events: none;
+
+    z-index: 20;
+}
+
+
+/* =========================================================
+   ADRESA ISPOD KARTE
+========================================================= */
+
+.byme-map-address {
+    margin-top: 15px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    text-align: center;
+}
+
+
+.byme-map-address strong {
+    color: #20eaff;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+
+.byme-map-address span {
+    color: #ffffff;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   AI SEKCIJA
+========================================================= */
+
+.byme-ai-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    background:
+        rgba(4, 15, 60, 0.72);
+
+    border:
+        1px solid rgba(0, 229, 255, 0.35);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 25px rgba(0, 229, 255, 0.08);
+}
+
+
+/* =========================================================
+   AI TEXTAREA
+   DESKTOP:
+   600 x 800 PX
+========================================================= */
+
+#aiQuestion {
+    display: block;
+
+    width: 600px;
+
+    height: 800px;
+
+    min-width: 600px;
+
+    min-height: 800px;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 20px;
+
+    resize: vertical;
+
+    overflow: auto;
+
+    color: #ffffff;
+
+    background:
+        rgba(0, 0, 0, 0.35);
+
+    border:
+        1px solid rgba(0, 229, 255, 0.55);
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+#aiQuestion::placeholder {
+    color:
+        rgba(255, 255, 255, 0.55);
+
+    opacity: 1;
+}
+
+
+#aiQuestion:focus {
+    border-color:
+        #20eaff;
+
+    box-shadow:
+        0 0 15px rgba(0, 229, 255, 0.20);
+}
+
+
+/* =========================================================
+   AI GUMBI
+========================================================= */
+
+.byme-ai-actions {
+    width: 600px;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+
+.byme-ai-actions button {
+    min-width: 140px;
+
+    min-height: 42px;
+
+    padding: 11px 20px;
+
+    box-sizing: border-box;
+
+    color: #00102c;
+
+    background:
+        #20eaff;
+
+    border:
+        1px solid #20eaff;
+
+    border-radius: 6px;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        opacity 0.25s ease;
+}
+
+
+.byme-ai-actions button:hover {
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 18px rgba(0, 229, 255, 0.45);
+}
+
+
+.byme-ai-actions button:disabled {
+    opacity: 0.55;
+
+    cursor: wait;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+.byme-ai-actions button:last-child {
+    color: #ffffff;
+
+    background:
+        rgba(7, 20, 92, 0.85);
+
+    border-color:
+        rgba(0, 229, 255, 0.55);
+}
+
+
+/* =========================================================
+   AI STATUS
+========================================================= */
+
+.byme-ai-status {
+    width: 600px;
+
+    max-width: 100%;
+
+    min-height: 22px;
+
+    box-sizing: border-box;
+
+    margin-top: 15px;
+
+    color: #20eaff;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    text-align: left;
+}
+
+
+.byme-ai-status.error {
+    color: #ff6b6b;
+}
+
+
+/* =========================================================
+   AI ODGOVOR
+========================================================= */
+
+.byme-ai-answer {
+    width: 600px;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    margin-top: 25px;
+
+    padding: 25px;
+
+    display: none;
+
+    color: #ffffff;
+
+    background:
+        rgba(0, 0, 0, 0.30);
+
+    border:
+        1px solid rgba(0, 229, 255, 0.35);
+
+    border-radius: 8px;
+}
+
+
+.byme-ai-answer.visible {
+    display: block;
+}
+
+
+.byme-ai-answer h3 {
+    margin: 0 0 15px;
+
+    color: #20eaff;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 600;
+}
+
+
+#aiAnswerText {
+    color: #ffffff;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   POVRATAK NA VRH
+========================================================= */
+
+.byme-top-button {
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 48px;
+
+    height: 48px;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    border-radius: 50%;
+
+    color: #00102c;
+
+    background:
+        #20eaff;
+
+    border:
+        1px solid #20eaff;
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 1000;
+
+    box-shadow:
+        0 0 15px rgba(0, 229, 255, 0.40);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.byme-top-button:hover {
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 0 25px rgba(0, 229, 255, 0.60);
+}
+
+
+/* =========================================================
+   TABLET
+   DO 1200 PX
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .byme-page-buttons {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+
+    .byme-author-section,
+    .byme-contact-section,
+    .byme-location-section,
+    .byme-ai-section {
+        width: 100%;
+    }
+
+
+    .byme-author-card {
+        padding: 25px;
+    }
+
+
+    .byme-contact-card {
+        gap: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBITEL / TABLET
+   DO 900 PX
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .byme-page-buttons {
+        width: 100%;
+
+        max-width:
+            calc(100% - 30px);
+
+        margin-top: 20px;
+
+        margin-bottom: 40px;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+
+    .byme-page-buttons a {
+        min-height: 50px;
+
+        padding:
+            10px 8px;
+
+        font-size: 12px;
+    }
+
+
+    .byme-author-section,
+    .byme-contact-section,
+    .byme-location-section,
+    .byme-ai-section {
+
+        width: 100%;
+
+        max-width:
+            calc(100% - 30px);
+
+        margin-bottom: 55px;
+    }
+
+
+    .byme-author-card {
+        padding: 22px;
+    }
+
+
+    .byme-author-card p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+
+    .byme-contact-card {
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 22px;
+    }
+
+
+    .byme-contact-item {
+        min-width: 0;
+
+        width: 100%;
+    }
+
+
+    .byme-map-box {
+        width: 400px;
+
+        height: 400px;
+
+        max-width: 100%;
+    }
+
+
+    .byme-map-iframe {
+        width: 400px;
+
+        height: 400px;
+
+        max-width: 100%;
+    }
+
+
+    .byme-ai-card {
+        padding: 22px;
+    }
+
+
+    #aiQuestion {
+        width: 600px;
+
+        height: 800px;
+
+        min-width: 0;
+
+        max-width: 100%;
+
+        min-height: 800px;
+    }
+
+
+    .byme-ai-actions {
+        width: 600px;
+
+        max-width: 100%;
+    }
+
+
+    .byme-ai-status {
+        width: 600px;
+
+        max-width: 100%;
+    }
+
+
+    .byme-ai-answer {
+        width: 600px;
+
+        max-width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   MANJI MOBITEL
+   DO 650 PX
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .byme-page-buttons {
+        max-width:
+            calc(100% - 24px);
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+
+    .byme-page-buttons a {
+        min-height: 48px;
+
+        font-size: 12px;
+    }
+
+
+    .byme-author-section,
+    .byme-contact-section,
+    .byme-location-section,
+    .byme-ai-section {
+
+        max-width:
+            calc(100% - 24px);
+    }
+
+
+    .byme-author-card {
+        padding: 18px;
+    }
+
+
+    .byme-author-card p {
+        font-size: 14px;
+
+        line-height: 1.65;
+    }
+
+
+    .byme-contact-card {
+        padding: 18px;
+    }
+
+
+    .byme-contact-item a {
+        font-size: 15px;
+    }
+
+
+    /*
+     * KARTA
+     *
+     * Na mobitelu zauzima dostupnu širinu.
+     * Visina ostaje 400 px.
+     */
+
+    .byme-map-box {
+        width: 100%;
+
+        height: 400px;
+    }
+
+
+    .byme-map-iframe {
+        width: 100%;
+
+        height: 400px;
+    }
+
+
+    /*
+     * AI
+     *
+     * Širina se prilagođava ekranu.
+     * Visina ostaje 800 px.
+     */
+
+    .byme-ai-card {
+        padding: 15px;
+    }
+
+
+    #aiQuestion {
+        width: 100%;
+
+        height: 800px;
+
+        min-width: 0;
+
+        min-height: 800px;
+
+        max-width: 100%;
+    }
+
+
+    .byme-ai-actions {
+        width: 100%;
+
+        max-width: 100%;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 10px;
+    }
+
+
+    .byme-ai-actions button {
+        width: 100%;
+
+        min-width: 0;
+    }
+
+
+    .byme-ai-status {
+        width: 100%;
+
+        max-width: 100%;
+    }
+
+
+    .byme-ai-answer {
+        width: 100%;
+
+        max-width: 100%;
+
+        padding: 18px;
+    }
+
+
+    .byme-top-button {
+        right: 15px;
+
+        bottom: 15px;
+
+        width: 44px;
+
+        height: 44px;
+    }
+
+}
+
+
+/* =========================================================
+   VRLO MALI EKRANI
+   DO 400 PX
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .byme-page-buttons {
+        max-width:
+            calc(100% - 18px);
+    }
+
+
+    .byme-author-section,
+    .byme-contact-section,
+    .byme-location-section,
+    .byme-ai-section {
+
+        max-width:
+            calc(100% - 18px);
+    }
+
+
+    .byme-author-card {
+        padding: 15px;
+    }
+
+
+    .byme-contact-card {
+        padding: 15px;
+    }
+
+
+    .byme-map-box {
+        height: 350px;
+    }
+
+
+    .byme-map-iframe {
+        height: 350px;
+    }
+
+
+    #aiQuestion {
+        height: 800px;
+
+        min-height: 800px;
+    }
+
+}
